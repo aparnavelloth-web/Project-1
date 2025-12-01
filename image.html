@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Sample Webpage for HTML Fundamentals">
+    <meta name="author" content="Student Name">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentals of HTML - Extended Sample Page</title>
+</head>
+<body>
+
+    <!-- Root element starts -->
+    <h1>Fundamentals of HTML</h1>
+
+    <h2>Introduction</h2>
+    <p>
+        HTML stands for <strong>HyperText Markup Language</strong>.  
+        It is the <em>standard language</em> used to create webpages.  
+        <mark>Every webpage you see is built on HTML.</mark>
+    </p>
+
+    <hr>
+
+    <h2>Basic Tags</h2>
+    <p>
+        HTML documents use <small>tags</small> to define structure and meaning.  
+        For example:
+    </p>
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li><abbr title="World Wide Web">WWW</abbr></li>
+        <li><cite>HTML5 Guide</cite></li>
+        <li><dfn>Tag</dfn> – A keyword wrapped in angle brackets <code>&lt; &gt;</code></li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Headings</li>
+        <li>Paragraphs</li>
+        <li>Lists
+            <ul>
+                <li>Unordered List</li>
+                <li>Ordered List</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h3>Headings and Paragraphs</h3>
+    <p>This is a normal paragraph. Line breaks<br>can be added using the <code>&lt;br&gt;</code> tag.</p>
+
+    <hr>
+
+    <h2>Quotations and Comments</h2>
+    <blockquote>
+        “HTML is the backbone of the web.”
+    </blockquote>
+    <p>
+        As Tim Berners-Lee once said: <q>The Web does not just connect machines, it connects people.</q>
+    </p>
+    <!-- This is an HTML comment, not visible on the page -->
+
+    <hr>
+
+    <h2>Types of HTML Tags</h2>
+    <p>
+        <strong>Paired Tags:</strong> Have an opening and closing tag (e.g., <code>&lt;p&gt;...&lt;/p&gt;</code>)  
+        <br>
+        <strong>Unpaired Tags:</strong> Do not require a closing tag (e.g., <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>).
+    </p>
+
+    <h3>Block-level vs Inline Elements</h3>
+    <p>
+        Block-level elements (e.g., <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>)  
+        always start on a new line.  
+    </p>
+    <p>
+        Inline elements (e.g., <code>&lt;span&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>)  
+        appear within a line of text like <span style="color:blue;">this blue word</span>.
+    </p>
+
+    <hr>
+
+    <h2>Image Example</h2>
+    <img src="https://via.placeholder.com/200" alt="Sample Image">
+
+    <h2>Video Example</h2>
+    <video width="320" height="240" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2>Iframe Example</h2>
+    <iframe src="https://www.example.com" width="400" height="200" title="Sample Iframe"></iframe>
+
+    <hr>
+
+    <h2>Table Example</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Student Marks</caption>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Aparna</td>
+            <td>Math</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td>Dora</td>
+            <td>Physics</td>
+            <td>88</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Form Example</h2>
+    <form action="hy.py" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female<br><br>
+
+        <label for="course">Choose Course:</label>
+        <select id="course" name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+        </select><br><br>
+
+        <textarea rows="4" cols="40" placeholder="Enter your feedback"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <hr>
+    <footer>
+        <p><small>Created by Student for College Exam</small></p>
+    </footer>
+
+</body>
+</html>
+
+   
